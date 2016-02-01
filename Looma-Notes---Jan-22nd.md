@@ -16,19 +16,19 @@ The MongoDB database does not actually store any information. Instead, it stores
 
 ### Search and Filter Notes
 * Textbook Information
-  *Class (accessible through radio buttons?)
-  *Grade
-  *Chapters (By Display Name or #)
-  *Filesystem (organized by media)
+  * Class (accessible through radio buttons?)
+  * Grade
+  * Chapters (By Display Name or #)
+  * Filesystem (organized by media)
 
 ### Design
-*Filter and Search may be larger
-  *Imagine iMovie-style editing software
-*Only one preview necessary.
-*Generic/Text addition slides (TinyMCE/CKEditor/etc)
+* Filter and Search may be larger
+  * Imagine iMovie-style editing software
+* Only one preview necessary.
+* Generic/Text addition slides (TinyMCE/CKEditor/etc)
 
 #### Extra
-*Looma itself runs on Ubuntu - ARM Processor
-*PHP Full-screen video player has already been implemented
-*Review mode?
-*Viewer.js library may be useful to look up
+* Looma itself runs on Ubuntu - ARM Processor
+* PHP Full-screen video player has already been implemented
+* Review mode?
+* Viewer.js library may be useful to look up
