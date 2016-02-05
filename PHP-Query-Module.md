@@ -5,7 +5,8 @@ The Query module is designed to provide a server-side module which the HTML Sear
 * Query MongoDB using relevant search parameters
 
 ###Return to Front-End App
-* JSON Object containing
+*Array of JSON objects (one object for each piece of content)
+* JSON Object contains:
  * Thumbnail
  * Title
  * Book & Grade
