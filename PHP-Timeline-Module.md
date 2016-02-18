@@ -9,5 +9,5 @@ Lesson Plans are intended to be stored in a separate database in MongoDB.
 * Update/Retrieve a Timeline
 
 ### Return to Front-End
-* Array of Mongo ObjectId's
+* JSON of all information
 * Confirmation of Save to disk
