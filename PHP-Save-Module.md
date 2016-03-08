@@ -6,7 +6,6 @@ Lesson Plans are intended to be stored in a separate database in MongoDB.
 
 ### Timeline Module Definition
 * Save/Write Timeline to Mongo
-* Update/Retrieve a Timeline
 
 ### Return to Front-End
 * JSON of all information
