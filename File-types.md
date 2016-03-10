@@ -1,4 +1,4 @@
-***FILETYPE
+*** FILE TYPES
 * EP 
 * gif 
 * html
