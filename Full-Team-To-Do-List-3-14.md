@@ -16,7 +16,7 @@
 ### Back End
 * QUERY
  * Search
-  * Build Search
+   * Build Search
  * Filter
   * Chain Filters in PHP
   * Come up with controller JS that connects to filter
