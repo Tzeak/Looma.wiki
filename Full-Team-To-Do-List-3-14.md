@@ -1,5 +1,5 @@
-### Full Team To-Do List
-* Front End
+# Full Team To-Do List
+### Front End
  * TIMELINE
   * Visual representation of different types of media in the timeline (some don't have thumb nails, different media types)
   * Display timeline jpegs
@@ -11,4 +11,8 @@
  * Loaded saved lessons need remove button
  * Preview
  * Stylin ;)
+
+
+### Back End
+* 
 
