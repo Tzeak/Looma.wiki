@@ -18,7 +18,9 @@
  * Search
    * Build Search
  * Filter
-  * Chain Filters in PHP
-  * Come up with controller JS that connects to filter
+   * Chain Filters in PHP
 
 
+### Controller
+* Query
+ * Come up with controller JS that connects to filter
