@@ -8,15 +8,3 @@ The PHP Open Odule defines how the application will retrieve and load Timelines 
 ### Return to Front-End
 * Lesson Plan with Specific ObjectId
 * Lesson Plans that match Name
-
-### Mongo file types
-* EP 
-* gif 
-* html
-* jpg 
-* mov 
-* mp3 
-* mp4 
-* mp5 
-* pdf 
-* png 
