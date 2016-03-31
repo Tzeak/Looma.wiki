@@ -1,6 +1,6 @@
 # Full Team To-Do List
 ### Front End
- [] TIMELINE
+ [x] TIMELINE
   [] Visual representation of different types of media in the timeline (some don't have thumb nails, different media types)
        [] thumbnail for textbooks, icons for each other media type?
   [] Display timeline jpegs
