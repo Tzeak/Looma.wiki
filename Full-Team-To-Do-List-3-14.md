@@ -10,7 +10,6 @@
        * Any time you change HTML -> ui.js file
        * When you collect data from HTML -> query.js
 
-  * Make sure saved timeline requires a title -DONE
  * Loaded saved lessons need remove button
  * Preview
  * Stylin ;)
