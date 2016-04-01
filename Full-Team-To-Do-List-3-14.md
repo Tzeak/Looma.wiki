@@ -6,7 +6,7 @@
        * thumbnail for textbooks, icons for each other media type? DONE
   * Display timeline jpegs (using dummy data variables)
 
-  * Separate loading JSON (requesting data from mongo) vs. displaying JSON
+  * Separate loading JSON (requesting data from mongo) vs. displaying JSON DONE
        * Any time you change HTML -> ui.js file
        * When you collect data from HTML -> query.js
 
