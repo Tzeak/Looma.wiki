@@ -3,8 +3,8 @@
  * TIMELINE
   * Match dummy data - DONE
   * Visual representation of different types of media in the timeline (some don't have thumb nails, different media types)
-       * thumbnail for textbooks, icons for each other media type? THEN SUPIS GONNA DO THIS
-  * Display timeline jpegs (using dummy data variables) - SUPI GONNA DO THIS NOW!
+       * thumbnail for textbooks, icons for each other media type? DONE
+  * Display timeline jpegs (using dummy data variables)
 
   * Separate loading JSON (requesting data from mongo) vs. displaying JSON
        * Any time you change HTML -> ui.js file
