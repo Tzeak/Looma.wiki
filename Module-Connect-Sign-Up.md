@@ -1,7 +1,7 @@
 #Module Connect Sign-Up
 ### Timeline
 * **Status:** 
-  * Front End: Done *(Need php script for accessing thumbnail filenames; need to organize code)
+  * Front End: Done *(Need php script for accessing thumbnail filenames)
   * Back End: Done
 * **Team:**
 
