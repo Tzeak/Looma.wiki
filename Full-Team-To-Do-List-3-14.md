@@ -10,6 +10,7 @@
        * Any time you change HTML -> ui.js file
        * When you collect data from HTML -> query.js
 
+ * clear existing results when submitting a new search (results)
  * Loaded saved lessons need remove button
  * Preview
  * Stylin ;)
