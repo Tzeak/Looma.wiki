@@ -1,42 +1,42 @@
 #Module Connect Sign-Up
 ### Timeline
 * **Status:** 
-  * Front End: 
+  * Front End: ALMOST DONE!!!
   * Back End: Done
 * **Team:**
 
 ### Results
 * **Status:** 
-  * Front End: 
+  * Front End: Done
   * Back End: Done
 * **Team:**
 
 ### Open
 * **Status:** 
-  * Front End: 
+  * Front End: Need to connect open.html with edit/presentation modes
   * Back End: Done
 * **Team:**
 
 ### Save
 * **Status:** 
-  * Front End: 
+  * Front End: Done
   * Back End: Done
 * **Team:**
 
 ### Query (Filter/Search)
 * **Status:** 
-  * Front End: 
+  * Front End: Done
   * Back End: _Still need to do search_
 * **Team:** Kupi
 
 ### Presentation
 * **Status:** 
-  * Front End: 
+  * Front End: Need to connect open.html with edit/presentation modes
   * Back End: N/A
 * **Team:**
 
 ### Preview
 * **Status:** 
-  * Front End: 
+  * Front End: Not done
   * Back End: N/A
 * **Team:**
