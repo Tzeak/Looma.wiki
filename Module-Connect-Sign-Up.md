@@ -9,7 +9,7 @@
 * **Status:** 
   * Front End: Done
   * Back End: Done
-* **Team:**
+* **Team:** kupi
 
 ### Open
 * **Status:** 
