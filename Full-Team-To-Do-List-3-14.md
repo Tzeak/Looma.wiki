@@ -15,6 +15,9 @@
  * Preview
  * Stylin ;)
 
+### 4_6 Front End
+* timeline results: add subject, filetype
+
 
 ### Back End
 * QUERY
