@@ -27,7 +27,7 @@
 * **Status:** 
   * Front End: Done
   * Back End: _Still need to do search_
-* **Team:** Kupi
+* **Team:** Kupi #filterdone
 
 ### Presentation
 * **Status:** 
