@@ -1,17 +1,14 @@
 # Full Team To-Do List
 ### Front End
- * TIMELINE
-  * Visual representation of different types of media in the timeline (some don't have thumb nails, different media types)
-       * thumbnail for textbooks, icons for each other media type?
-  * Display timeline jpegs
-  * Separate loading JSON (requesting data from mongo) vs. displaying JSON
-  * Any time you change HTML -> ui.js file
-  * When you collect data from HTML -> query.js
-  * Match dummy data
-  * Make sure saved timeline requires a title -DONE
  * Loaded saved lessons need remove button
  * Preview
+    * create cases for displaying different types of media (pdf, mp3, mp4, ep)
+    * full screen option
+    * connecting timeline items to display window (onclick)
  * Stylin ;)
+
+### 4_6 Front End
+* timeline results: add subject, filetype
 
 
 ### Back End
