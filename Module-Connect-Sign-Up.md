@@ -1,15 +1,15 @@
 #Module Connect Sign-Up
 ### Timeline
 * **Status:** 
-  * Front End: Done *(Need php script for accessing thumbnail filenames)
-  * Back End: Done
+  * Front End: Done 
+  * Back End: *(Need php script for accessing thumbnail filenames)*
 * **Team:**
 
 ### Results
 * **Status:** 
   * Front End: Done
-  * Back End: Done
-* **Team:** kupi
+  * Back End: Chapter Broken
+* **Team:** kosher
 
 ### Open
 * **Status:** 
