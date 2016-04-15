@@ -26,7 +26,7 @@
 ### Query (Filter/Search)
 * **Status:** 
   * Front End: Done
-  * Back End: _Still need to do search_
+  * Back End: _Still need to do search_ & _Need to separate Activites & Dictionary_
 * **Team:** Kupi #filterdone
 
 ### Presentation
