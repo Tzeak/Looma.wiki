@@ -3,7 +3,6 @@
 	* gif
 	* jpg
 	* png
-	* pdf
 
 * Video
 	* mov
@@ -18,6 +17,8 @@
 * Misc
 	* EP
 	* html
+	* pdf
+
 	
 Raw File Types
 * EP 
