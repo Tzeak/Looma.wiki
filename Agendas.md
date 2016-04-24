@@ -1,6 +1,10 @@
 #Group Meeting Agendas
 
 ### Week 4, Weds.
+* BACK END FIXES --
+  * S matches SS... should only match S. Need to change query.php
+
+### Week 4, Weds.
 * Will the mongo object IDs work? Ask Roshan to reexplain 
 * Talk about splitting results into the 4 different collections... right now Back End sends Front End an object with 3 things, each has an array from "textbooks", "chapters", and "actdict"
 
