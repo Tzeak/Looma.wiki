@@ -9,7 +9,12 @@
 * **Status:** 
   * Front End: Done
   * Back End: Chapter Broken
-* **Team:** kosher
+* **Team:** kupi
+* **STILL TO DO**
+  * Accommodate for lack of 0's before some chapters _(we e-mailed skip already, waiting for reply)_
+  * Extract section #s when there is a decimal
+     * Make different display for sections in results box
+  * Figure out why there are dn for some and ndn for some and not the same always???????????
 
 ### Open
 * **Status:** 
@@ -27,6 +32,7 @@
 * **Status:** 
   * Front End: Done
   * Back End: _Still need to do search_ & _Need to separate Activites & Dictionary_
+     * **TO FIX:** Get Roshan's fix ID function working again (Kate turned it off when separating act & dict)
 * **Team:** Kupi #filterdone
 
 ### Presentation
