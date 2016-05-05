@@ -13,3 +13,7 @@
 ### Modules
 * Present
   * Functionality
+
+### Other
+* Merges
+  * Styling & master
