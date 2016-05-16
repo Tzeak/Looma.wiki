@@ -45,3 +45,5 @@
   * Document & Pop up on page (???)
 * Responsiveness
   * Do it
+* Code formatting
+  * consistent use of ' vs "
