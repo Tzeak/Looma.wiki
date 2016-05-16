@@ -9,6 +9,7 @@
   * Checkboxes: Chapter & Section not working
   * File types: Elaborate on misc (include PDFs, etc.), and take PDFs out of Images return
   * Whole query search not working (not returning Nepali stuff)
+  * Separate S and SS
 
 ### Results
 * Front End
