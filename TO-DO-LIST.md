@@ -1,19 +1,17 @@
 # Full Team To-Do List
 ### Front End
-* Present
-  * Styling
 * Results
   * Lost thumbnails - get placeholders
   * Reformat layout for stuff - Have all be listed by textbook and stuff
 
 ### Back End
 * Filter
-  * Checkboxes for filetypes - change words/filter stuff
+  * Chapter & Section checkboxes are not working
+  * File types: Elaborate on misc (include PDFs, etc.)
+  * Take PDFs out of "images" return
 
 ### Modules
 * Present
   * Functionality
 
 ### Other
-* Merges
-  * Styling & master
