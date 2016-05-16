@@ -2,7 +2,6 @@
 ### Front End
 * Results
   * Lost thumbnails - get placeholders
-  * Reformat layout for stuff - Have all be listed by textbook and stuff
 
 ### Back End
 * Filter
