@@ -18,7 +18,6 @@
     * Errors: Thumbnail substring: If "item.fn" doesn't exist, skip over the object
     * File path: Put in a separate function so Skip can change if he wants to
   * Dictionary: formatting
-  * EPaath thumbnail: Fix filepath
   * Styling
     * Eventually make look nicer, take away ID, make buttons smaller, if you're previewing a certain result then make that background darker, if you hover over thumbnail make it large
 
@@ -33,8 +32,7 @@
 
 
 ### Preview
-* Epaath
-  * make work
+
 
 ### Timeline
 * Front End
