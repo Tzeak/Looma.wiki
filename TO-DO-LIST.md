@@ -2,7 +2,7 @@
 ---
 ## GAME PLAN
 0. Everyone - Clean up extra branches
-1. Kate and Supi - UI/UX Functionality of Edit Mode
+1. Kate and Supi - UI/UX Functionality of Edit Mode; Fix save w/o name
 2. Kate and Roshan - Search and Fix Query
 3. Supi and Elise - Styling and Thesis
 4. Elise and Roshan - Create connection between Edit and Present page
