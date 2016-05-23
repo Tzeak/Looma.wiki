@@ -3,12 +3,14 @@ Timeline
 * When you add a content, have timeline go to the most recently added one
 
 Results
+* Create separate function for image filepath
 * Add chapter menu to results div
 * Add a query string to results menu
 * Fix dictionary stuff
 * Preview: make html work
 * Lost thumbnail / invalid item being displayed
 * Results: when selecting/previewing something, make background diff color or add arrow or something
+* Fix buttons and make consistent
 
 Open
 * Open.html: Lesson rename option
