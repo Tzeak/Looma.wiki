@@ -3,7 +3,6 @@ Timeline
 * When you add a content, have timeline go to the most recently added one
 
 Results
-* Fix line height of results text sometimes (<p class="results_dn">)
 * Add chapter menu to results div
 * Add a query string to results menu
 * Fix dictionary stuff
