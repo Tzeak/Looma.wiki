@@ -7,3 +7,4 @@
 * Reordering saved timelines in open.html
 * Fix line height of results text sometimes (<p class="results_dn">)
 * PDFs not showing in activities
+* Preview: make html work
