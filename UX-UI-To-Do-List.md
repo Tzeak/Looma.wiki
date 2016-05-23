@@ -7,6 +7,7 @@ Results
 * Add chapter menu to results div
 * Add a query string to results menu
 * Fix dictionary stuff
+  * Separate by chapter/section
 * Preview: make html work
 * Lost thumbnail / invalid item being displayed
 * Results: when selecting/previewing something, make background diff color or add arrow or something
