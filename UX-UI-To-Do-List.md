@@ -7,3 +7,4 @@
 * Reordering saved timelines in open.html
 * Fix line height of results text sometimes (<p class="results_dn">)
 * Preview: make html work
+* Lost thumbnail / invalid item being displayed
