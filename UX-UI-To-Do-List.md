@@ -8,3 +8,4 @@
 * Fix line height of results text sometimes (<p class="results_dn">)
 * Preview: make html work
 * Lost thumbnail / invalid item being displayed
+* Results: when selecting/previewing something, make background diff color or add arrow or something
