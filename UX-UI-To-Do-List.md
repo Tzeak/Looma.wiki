@@ -16,6 +16,5 @@ Open
 * Open.html: Lesson rename option
 * Reordering saved timelines in open.html
 
-Kate
-
-Supi
+Code
+* Accommodate for lack of "fn" in "Nepali" objects
