@@ -3,7 +3,7 @@ Timeline
 * When you add a content, have timeline go to the most recently added one
 
 Results
-* Add chapter menu to results div
+* Add chapter/section menu to results div
 * Add a query string to results menu
 * Fix dictionary stuff
   * Separate by chapter/section
