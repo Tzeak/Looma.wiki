@@ -17,4 +17,4 @@ Open
 * Reordering saved timelines in open.html
 
 Code
-* Accommodate for lack of "fn" in "Nepali" objects
+* NEPALI: Accommodate for lack of "fn" in "Nepali" objects
